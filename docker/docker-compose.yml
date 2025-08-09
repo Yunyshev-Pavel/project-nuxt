@@ -1,0 +1,13 @@
+version: "3.9"
+name: "project-nuxt"
+
+services:
+  postgres:
+    container_name: "project-nuxt-postgres"
+    image: postgres:17
+    environment:
+      POSTGRES_DB: "project-nuxt"
+      POSTGRES_USER: root
+      POSTGRES_PASSWORD: root
+    ports:
+      - "5432:5432"
