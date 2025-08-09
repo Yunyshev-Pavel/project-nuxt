@@ -25,3 +25,5 @@ logs/
 
 # Prisma generated folder
 /app/generated/prisma/
+
+postgresql_17.app.zip
